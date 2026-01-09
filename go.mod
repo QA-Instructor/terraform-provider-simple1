@@ -1,4 +1,4 @@
-module github.com/hashicorp/terraform-provider-scaffolding-framework
+module github.com/qa-instructor/terraform-provider-simple1
 
 go 1.24.0
 
